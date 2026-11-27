@@ -38,31 +38,10 @@
   security.sudo-rs.wheelNeedsPassword = false;
 
   # WSL Settings > Network > Mode > "mirrored" needed
-  users.users.cntlm.group = "cntlm";
-  users.groups.cntlm = {};
-  services.cntlm = {
-    enable = true;
-    username = "sdc2tt";
-    domain = "tt.de.bosch.com";
-    password = "/etc/cntlm.password";
-    # $ nix run nixpkgs#cntlm -- -H
-
-    port = [ 3129 ];
-    proxy = [ "rb-proxy-de.bosch.com:8080" ];
-    noproxy = [
-      "127.0.0.1"
-      "localhost"
-      "127.*"
-      "172.*"
-      "192.168.50.1"
-      ".bshg.com"
-      ".bosch.com"
-    ];
-  };
   networking.proxy = {
-    httpProxy = "http://127.0.0.1:3129";
-    httpsProxy = "http://127.0.0.1:3129";
-    noProxy = "127.0.0.1,localhost,127.*,172.*,192.168.50.1,.bshg.com,.bosch.com";
+    httpProxy = "http://127.0.0.1:3128";
+    httpsProxy = "http://127.0.0.1:3128";
+    noProxy = "127.0.0.1,::1,localhost,127.*,10.*,172.*,192.168.50.1,.bshg.com,.bosch.com";
   };
 
   fileSystems = {
