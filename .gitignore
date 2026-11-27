@@ -1,15 +1,7 @@
-hosts.old/
-
-# direnv
-.direnv/
-
-# nix
-result
-result-*
-
-# fonts
-*.ttf
-
-# links
 *.link
 *.ln
+*.ttf
+/.direnv/
+/.env
+/hosts.old/
+/result*
