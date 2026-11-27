@@ -34,5 +34,6 @@
   },
   "toolbar": {
     "breadcrumbs": true
-  }
+  },
+  "load_direnv": "disabled"
 }
