@@ -1,6 +1,6 @@
 { pkgs, perSystem }:
 #$ nix develop .#default
-pkgs.mkShell {
+pkgs.mkShellNoCC {
   packages = with pkgs; [
     git
     jujutsu
