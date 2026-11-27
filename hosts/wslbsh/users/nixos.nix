@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, pkgs, ... }:
 
 #> legacyPackages.x86_64-linux.homeConfigurations."nixos@wslbsh".config
 {
@@ -24,6 +24,10 @@
       desktopEnvironment-umbriel
       noctalia
     ];
+
+  home.packages = with pkgs; [
+    claude-code
+  ];
 
   gtk.gtk3.bookmarks = [
     "file:///mnt/u/DavidWORK"
