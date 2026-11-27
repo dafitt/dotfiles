@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ config, inputs, ... }:
 
 #> nixosConfigurations.TT-WCN13114.config
 {
@@ -36,6 +36,9 @@
     startMenuLaunchers = true;
   };
   security.sudo-rs.wheelNeedsPassword = false;
+
+  # Fix "Failed to start the systemd user session for 'nixos'".
+  users.users.${config.wsl.defaultUser}.linger = true;
 
   # WSL Settings > Network > Mode > "mirrored" needed
   networking.proxy = {
