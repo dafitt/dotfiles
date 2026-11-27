@@ -1,6 +1,6 @@
 { inputs, ... }:
 
-#> legacyPackages.x86_64-linux.homeConfigurations."nixos@TT-WCN13114".config
+#> legacyPackages.x86_64-linux.homeConfigurations."nixos@wslbsh".config
 {
   home.stateVersion = "26.05";
 
