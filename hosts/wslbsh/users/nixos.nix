@@ -25,6 +25,10 @@
       noctalia
     ];
 
+  dafitt = {
+    editor-micro.setAsDefaultEditor = true;
+  };
+
   home.packages = with pkgs; [
     claude-code
   ];
